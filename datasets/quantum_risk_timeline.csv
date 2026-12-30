@@ -1,0 +1,17 @@
+date,category,entity,event,source_book_ref
+1925-06,Quantum Mechanics Foundation,Werner Heisenberg (Helgoland),Formulates matrix mechanics foundation of quantum theory.,"QUANTUM Front Timeline, Ch. 0b"
+1980,Early Computing Theory,Paul Benioff & Yuri Manin,Independently publish early models of quantum-mechanical computing.,QUANTUM Profile Rule / Ch. 1
+1981-05,Simulation Proposal,Richard Feynman (MIT Endicott House),Proposes building quantum hardware to simulate quantum physical systems.,"QUANTUM Front Timeline, Ch. 1"
+1982-10-28,Fundamental Bound,Wootters & Zurek (Nature),Proves no-cloning theorem: unknown arbitrary quantum states cannot be copied.,QUANTUM Front Timeline
+1994-04,Cryptanalysis Algorithm,Peter Shor (Bell Labs),Demonstrates polynomial-time quantum algorithms for discrete logarithms and integer factoring.,"QUANTUM Front Timeline, Ch. 2"
+1995-07-14,Hardware Gate,NIST (Beryllium Ion Trap),Submits experimental demonstration of a quantum logic gate inside a trapped beryllium ion.,"QUANTUM Front Timeline, Ch. 3"
+1996-10 to 1996-11,Error Correction Theory,Threshold Theorem Teams,Shows fault-tolerant quantum computation of arbitrary length works below a threshold error rate.,"QUANTUM Front Timeline, Ch. 11"
+2019-10-23,Sampling Benchmark,Google Sycamore,Google reports 200-second random circuit sampling on 53 physical qubits (classical estimates later revised sharply downward).,"QUANTUM Front Timeline, Ch. 5"
+2021-11,Classical Counter-Benchmark,Tensor-Network GPU Team,Simulates Sycamore's 2019 sampling circuit in roughly 15 hours on classical GPUs.,"QUANTUM Front Timeline, Ch. 5"
+2024-08-13,Post-Quantum Standards,"NIST (FIPS 203, 204, 205)","Publishes initial finalized post-quantum cryptography standards (ML-KEM, ML-DSA, SLH-DSA).","QUANTUM Front Timeline, Ch. 16"
+2024-12-09,Error Correction Experiment,Google Willow (105 physical qubits),Reports one below-threshold logical qubit on a 105-physical-qubit superconducting chip without post-selection.,"QUANTUM Front Timeline, Ch. 11"
+2025-02-19,Topological Debate,Microsoft Majorana 1,Announces chip claim of topological qubits; Nature editors note accompanying paper did not prove Majorana zero modes.,"QUANTUM Front Timeline, Ch. 10"
+2026-03-30,Cryptographic Resource Sizing,arXiv Bitcoin Key Resource Papers,Two same-day papers estimate fault-tolerant physical qubit counts required to derive Bitcoin elliptic-curve keys; no such machine exists.,"QUANTUM Front Timeline, Ch. 17"
+2026-08-19,Modular Cryogenics,IBM Cryogenic Cell Link,Announces operation of first two connected modular cryogenic refrigerator units.,"QUANTUM Front Timeline, Ch. 12"
+2026-10-27,Migration Deadline,NIST PQC Transition Schedule,Final schedule marks legacy public-key schemes deprecated/at-risk after 2030 and disallowed in standards after 2035.,"QUANTUM Front Timeline, Ch. 16"
+2026-11,Hardware Baseline,Industry Status Check,No quantum computer has factored an RSA key or executed Shor's algorithm at cryptographic scale; five hardware companies and one software company hold 2026 public listings.,"QUANTUM Front Timeline, Ch. 15-17"

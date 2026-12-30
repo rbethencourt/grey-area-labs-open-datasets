@@ -1,0 +1,114 @@
+[
+  {
+    "date": "1925-06",
+    "category": "Quantum Mechanics Foundation",
+    "entity": "Werner Heisenberg (Helgoland)",
+    "event": "Formulates matrix mechanics foundation of quantum theory.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 0b"
+  },
+  {
+    "date": "1980",
+    "category": "Early Computing Theory",
+    "entity": "Paul Benioff & Yuri Manin",
+    "event": "Independently publish early models of quantum-mechanical computing.",
+    "source_book_ref": "QUANTUM Profile Rule / Ch. 1"
+  },
+  {
+    "date": "1981-05",
+    "category": "Simulation Proposal",
+    "entity": "Richard Feynman (MIT Endicott House)",
+    "event": "Proposes building quantum hardware to simulate quantum physical systems.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 1"
+  },
+  {
+    "date": "1982-10-28",
+    "category": "Fundamental Bound",
+    "entity": "Wootters & Zurek (Nature)",
+    "event": "Proves no-cloning theorem: unknown arbitrary quantum states cannot be copied.",
+    "source_book_ref": "QUANTUM Front Timeline"
+  },
+  {
+    "date": "1994-04",
+    "category": "Cryptanalysis Algorithm",
+    "entity": "Peter Shor (Bell Labs)",
+    "event": "Demonstrates polynomial-time quantum algorithms for discrete logarithms and integer factoring.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 2"
+  },
+  {
+    "date": "1995-07-14",
+    "category": "Hardware Gate",
+    "entity": "NIST (Beryllium Ion Trap)",
+    "event": "Submits experimental demonstration of a quantum logic gate inside a trapped beryllium ion.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 3"
+  },
+  {
+    "date": "1996-10 to 1996-11",
+    "category": "Error Correction Theory",
+    "entity": "Threshold Theorem Teams",
+    "event": "Shows fault-tolerant quantum computation of arbitrary length works below a threshold error rate.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 11"
+  },
+  {
+    "date": "2019-10-23",
+    "category": "Sampling Benchmark",
+    "entity": "Google Sycamore",
+    "event": "Google reports 200-second random circuit sampling on 53 physical qubits (classical estimates later revised sharply downward).",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 5"
+  },
+  {
+    "date": "2021-11",
+    "category": "Classical Counter-Benchmark",
+    "entity": "Tensor-Network GPU Team",
+    "event": "Simulates Sycamore's 2019 sampling circuit in roughly 15 hours on classical GPUs.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 5"
+  },
+  {
+    "date": "2024-08-13",
+    "category": "Post-Quantum Standards",
+    "entity": "NIST (FIPS 203, 204, 205)",
+    "event": "Publishes initial finalized post-quantum cryptography standards (ML-KEM, ML-DSA, SLH-DSA).",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 16"
+  },
+  {
+    "date": "2024-12-09",
+    "category": "Error Correction Experiment",
+    "entity": "Google Willow (105 physical qubits)",
+    "event": "Reports one below-threshold logical qubit on a 105-physical-qubit superconducting chip without post-selection.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 11"
+  },
+  {
+    "date": "2025-02-19",
+    "category": "Topological Debate",
+    "entity": "Microsoft Majorana 1",
+    "event": "Announces chip claim of topological qubits; Nature editors note accompanying paper did not prove Majorana zero modes.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 10"
+  },
+  {
+    "date": "2026-03-30",
+    "category": "Cryptographic Resource Sizing",
+    "entity": "arXiv Bitcoin Key Resource Papers",
+    "event": "Two same-day papers estimate fault-tolerant physical qubit counts required to derive Bitcoin elliptic-curve keys; no such machine exists.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 17"
+  },
+  {
+    "date": "2026-08-19",
+    "category": "Modular Cryogenics",
+    "entity": "IBM Cryogenic Cell Link",
+    "event": "Announces operation of first two connected modular cryogenic refrigerator units.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 12"
+  },
+  {
+    "date": "2026-10-27",
+    "category": "Migration Deadline",
+    "entity": "NIST PQC Transition Schedule",
+    "event": "Final schedule marks legacy public-key schemes deprecated/at-risk after 2030 and disallowed in standards after 2035.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 16"
+  },
+  {
+    "date": "2026-11",
+    "category": "Hardware Baseline",
+    "entity": "Industry Status Check",
+    "event": "No quantum computer has factored an RSA key or executed Shor's algorithm at cryptographic scale; five hardware companies and one software company hold 2026 public listings.",
+    "source_book_ref": "QUANTUM Front Timeline, Ch. 15-17"
+  }
+]

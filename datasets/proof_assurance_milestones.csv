@@ -1,0 +1,21 @@
+date,category,builder,milestone,ref
+1930-09,Foundations,David Hilbert & Kurt Godel (Konigsberg),Hilbert declares mathematical decidability; two days later Godel announces his First Incompleteness Theorem.,"Ch. 2, Ch. 11"
+1969-10,Foundations,Edsger W. Dijkstra (NATO Rome),"Warns that program testing shows the presence of bugs, never their absence.","Dedication, Prologue"
+1969 / 1980,Foundations,Haskell Curry & William Alvin Howard,Establishes Curry-Howard isomorphism: propositions are types and constructive proofs are runnable programs.,Ch. 2
+1994 to 1999,Crypto & Hardware,"Pentium FDIV, Ariane 5, Mars Climate Orbiter","Landmark arithmetic, overflow, and unit mismatches spur HOL Light and formal hardware pipelines.","Prologue, Ch. 12"
+2005 to 2009,Systems & Cloud,"Gonthier (Coq), Leroy (CompCert), Klein (seL4)","Four Color Theorem checked in Coq 7.3.1; CompCert C compiler and seL4 8,700-line C kernel proved end to end.","Ch. 1, Ch. 8"
+2013 to 2014,Formal Math,Leonardo de Moura (Lean) & Thomas Hales (Flyspeck),Lean initiated at Microsoft Research; Flyspeck completes formal verification of Kepler Conjecture.,"Ch. 1, Ch. 2"
+2020-12 to 2022-07,Formal Math,Peter Scholze & Johan Commelin (Liquid Tensor),Condensed mathematics Theorem 9.4 (May 2021) and main theorem (July 2022) certified in Lean.,Ch. 1
+2023-07 to 2023-12,Formal Math,"Lean FRO (de Moura, Ullrich) & Terence Tao (PFR)",Lean FRO launches for Lean 4; Tao PFR Lean 4 project catches edge-case bugs in human manuscript.,"Ch. 3, Ch. 6"
+2024-03 to 2024-05,Bounded AI,Mario Carneiro (lean4lean) & Dalrymple et al.,lean4lean verifies Lean kernel in Lean; Guaranteed Safe AI and UK ARIA £59M program launch.,"Ch. 2, Ch. 10"
+2024-07,AI Proving,Google DeepMind AlphaProof & AlphaGeometry 2,"Reaches 28/42 silver-medal score at IMO 2024 (later published in Nature, Nov 12, 2025).",Ch. 5
+2024-07-19,Systems & Cloud,CrowdStrike Falcon Channel File 291,Faulty kernel driver update crashes ~8.5M Windows devices (~$5.4B U.S. Fortune 500 impact).,"Prologue, Ch. 8"
+2025-07 to 2025-12,AI Proving,Harmonic Aristotle & Equational Theories,"Aristotle hits 35/42 gold score at IMO 2025; Tao team settles all 22,028,942 magma implications.","Ch. 5, Ch. 6"
+2025-09,Systems & Cloud,Beneficial AI Foundation & MIT (Vericoding),"12,504-spec Vericoding Benchmark shows LLMs score ~82% Dafny, ~44% Verus, ~27% Lean 4.",Ch. 7
+2026-05,Crypto & Hardware,Succinct SP1 + Nethermind & Ethereum leanerVM,62 RISC-V opcodes proved against Sail in Lean 4; Charon/Aeneas Rust cryptography lifted to Lean.,Ch. 9
+2026-06,Bounded AI,"Ammanamanchi, Bhat, Biderman Benchmark Audit","Uncovers 4,833 findings including 398 mechanically certified defects across five Lean benchmarks.","Ch. 4, Ch. 11"
+2026-07,AI Proving,IMO 2026 Shanghai Perfect 42/42 Scores,Huawei Celia and Xiaohongshu dots-note-3.0 hit 42/42 alongside frontier agentic harnesses.,Ch. 5
+2026-09-04 to 09-08,Formal Math,Anthropic Prove2Me (FLT) & OpenAI NavierStokes,Fermat's Last Theorem verified in 11 days (~13M LOC); OpenAI releases forced Navier-Stokes repo.,"Ch. 3, Ch. 6"
+2026-11-12,Bounded AI,Kevin Buzzard Four Criteria & Devcon 8 leanVM,"Codifies spec match, clean build, comparator check, and independent kernel checks; Drake targets 2028.","Prologue, Ch. 9"
+2026-11-20 to 11-25,Formal Math,"Levent Alpoge, Lean FRO, Luke Sernau, Terence Tao",Riemann Hypothesis ~17M-line proof certified in 24h via con-leche/con-ron; compressed to ~300K lines.,"Prologue, Ch. 6"
+2026-11-30 to 12-04,Systems & Cloud,AWS re:Invent C2 & Greenlight + Clay Statement,Project C2 finds >800 concurrency bugs in 22 OSS projects; Greenlight enforces deterministic agent guards.,"Ch. 8, Ch. 10"

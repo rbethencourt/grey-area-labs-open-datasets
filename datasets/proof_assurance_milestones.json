@@ -1,0 +1,142 @@
+[
+  {
+    "date": "1930-09",
+    "category": "Foundations",
+    "builder": "David Hilbert & Kurt Godel (Konigsberg)",
+    "milestone": "Hilbert declares mathematical decidability; two days later Godel announces his First Incompleteness Theorem.",
+    "ref": "Ch. 2, Ch. 11"
+  },
+  {
+    "date": "1969-10",
+    "category": "Foundations",
+    "builder": "Edsger W. Dijkstra (NATO Rome)",
+    "milestone": "Warns that program testing shows the presence of bugs, never their absence.",
+    "ref": "Dedication, Prologue"
+  },
+  {
+    "date": "1969 / 1980",
+    "category": "Foundations",
+    "builder": "Haskell Curry & William Alvin Howard",
+    "milestone": "Establishes Curry-Howard isomorphism: propositions are types and constructive proofs are runnable programs.",
+    "ref": "Ch. 2"
+  },
+  {
+    "date": "1994 to 1999",
+    "category": "Crypto & Hardware",
+    "builder": "Pentium FDIV, Ariane 5, Mars Climate Orbiter",
+    "milestone": "Landmark arithmetic, overflow, and unit mismatches spur HOL Light and formal hardware pipelines.",
+    "ref": "Prologue, Ch. 12"
+  },
+  {
+    "date": "2005 to 2009",
+    "category": "Systems & Cloud",
+    "builder": "Gonthier (Coq), Leroy (CompCert), Klein (seL4)",
+    "milestone": "Four Color Theorem checked in Coq 7.3.1; CompCert C compiler and seL4 8,700-line C kernel proved end to end.",
+    "ref": "Ch. 1, Ch. 8"
+  },
+  {
+    "date": "2013 to 2014",
+    "category": "Formal Math",
+    "builder": "Leonardo de Moura (Lean) & Thomas Hales (Flyspeck)",
+    "milestone": "Lean initiated at Microsoft Research; Flyspeck completes formal verification of Kepler Conjecture.",
+    "ref": "Ch. 1, Ch. 2"
+  },
+  {
+    "date": "2020-12 to 2022-07",
+    "category": "Formal Math",
+    "builder": "Peter Scholze & Johan Commelin (Liquid Tensor)",
+    "milestone": "Condensed mathematics Theorem 9.4 (May 2021) and main theorem (July 2022) certified in Lean.",
+    "ref": "Ch. 1"
+  },
+  {
+    "date": "2023-07 to 2023-12",
+    "category": "Formal Math",
+    "builder": "Lean FRO (de Moura, Ullrich) & Terence Tao (PFR)",
+    "milestone": "Lean FRO launches for Lean 4; Tao PFR Lean 4 project catches edge-case bugs in human manuscript.",
+    "ref": "Ch. 3, Ch. 6"
+  },
+  {
+    "date": "2024-03 to 2024-05",
+    "category": "Bounded AI",
+    "builder": "Mario Carneiro (lean4lean) & Dalrymple et al.",
+    "milestone": "lean4lean verifies Lean kernel in Lean; Guaranteed Safe AI and UK ARIA £59M program launch.",
+    "ref": "Ch. 2, Ch. 10"
+  },
+  {
+    "date": "2024-07",
+    "category": "AI Proving",
+    "builder": "Google DeepMind AlphaProof & AlphaGeometry 2",
+    "milestone": "Reaches 28/42 silver-medal score at IMO 2024 (later published in Nature, Nov 12, 2025).",
+    "ref": "Ch. 5"
+  },
+  {
+    "date": "2024-07-19",
+    "category": "Systems & Cloud",
+    "builder": "CrowdStrike Falcon Channel File 291",
+    "milestone": "Faulty kernel driver update crashes ~8.5M Windows devices (~$5.4B U.S. Fortune 500 impact).",
+    "ref": "Prologue, Ch. 8"
+  },
+  {
+    "date": "2025-07 to 2025-12",
+    "category": "AI Proving",
+    "builder": "Harmonic Aristotle & Equational Theories",
+    "milestone": "Aristotle hits 35/42 gold score at IMO 2025; Tao team settles all 22,028,942 magma implications.",
+    "ref": "Ch. 5, Ch. 6"
+  },
+  {
+    "date": "2025-09",
+    "category": "Systems & Cloud",
+    "builder": "Beneficial AI Foundation & MIT (Vericoding)",
+    "milestone": "12,504-spec Vericoding Benchmark shows LLMs score ~82% Dafny, ~44% Verus, ~27% Lean 4.",
+    "ref": "Ch. 7"
+  },
+  {
+    "date": "2026-05",
+    "category": "Crypto & Hardware",
+    "builder": "Succinct SP1 + Nethermind & Ethereum leanerVM",
+    "milestone": "62 RISC-V opcodes proved against Sail in Lean 4; Charon/Aeneas Rust cryptography lifted to Lean.",
+    "ref": "Ch. 9"
+  },
+  {
+    "date": "2026-06",
+    "category": "Bounded AI",
+    "builder": "Ammanamanchi, Bhat, Biderman Benchmark Audit",
+    "milestone": "Uncovers 4,833 findings including 398 mechanically certified defects across five Lean benchmarks.",
+    "ref": "Ch. 4, Ch. 11"
+  },
+  {
+    "date": "2026-07",
+    "category": "AI Proving",
+    "builder": "IMO 2026 Shanghai Perfect 42/42 Scores",
+    "milestone": "Huawei Celia and Xiaohongshu dots-note-3.0 hit 42/42 alongside frontier agentic harnesses.",
+    "ref": "Ch. 5"
+  },
+  {
+    "date": "2026-09-04 to 09-08",
+    "category": "Formal Math",
+    "builder": "Anthropic Prove2Me (FLT) & OpenAI NavierStokes",
+    "milestone": "Fermat's Last Theorem verified in 11 days (~13M LOC); OpenAI releases forced Navier-Stokes repo.",
+    "ref": "Ch. 3, Ch. 6"
+  },
+  {
+    "date": "2026-11-12",
+    "category": "Bounded AI",
+    "builder": "Kevin Buzzard Four Criteria & Devcon 8 leanVM",
+    "milestone": "Codifies spec match, clean build, comparator check, and independent kernel checks; Drake targets 2028.",
+    "ref": "Prologue, Ch. 9"
+  },
+  {
+    "date": "2026-11-20 to 11-25",
+    "category": "Formal Math",
+    "builder": "Levent Alpoge, Lean FRO, Luke Sernau, Terence Tao",
+    "milestone": "Riemann Hypothesis ~17M-line proof certified in 24h via con-leche/con-ron; compressed to ~300K lines.",
+    "ref": "Prologue, Ch. 6"
+  },
+  {
+    "date": "2026-11-30 to 12-04",
+    "category": "Systems & Cloud",
+    "builder": "AWS re:Invent C2 & Greenlight + Clay Statement",
+    "milestone": "Project C2 finds >800 concurrency bugs in 22 OSS projects; Greenlight enforces deterministic agent guards.",
+    "ref": "Ch. 8, Ch. 10"
+  }
+]

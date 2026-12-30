@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Base44 (Wix Acquisition)",
+    "category": "Solo / Acquisition",
+    "badge": "badge-solo",
+    "date": "Jun 18, 2025",
+    "finding": "Tel Aviv founder Maor Shlomo reached 250,000 users in 6 months ($189,000 May 2025 profit, $0 VC, 8 late staff); Wix acquired Base44 for $80M cash plus earnouts toward ~$280M.",
+    "ref": "Ch. 6"
+  },
+  {
+    "name": "Midjourney",
+    "category": "AI Outlier",
+    "badge": "badge-outlier",
+    "date": "2023 to 2026",
+    "finding": "Self-funded ($0 VC) Discord lab reached ~$200M revenue with ~11 staff (~$18M/FTE) in 2023, $300M FY24 with ~60 staff, advancing toward ~$500M ARR with ~60 to 110 staff.",
+    "ref": "Ch. 6"
+  },
+  {
+    "name": "Lovable",
+    "category": "AI Outlier",
+    "badge": "badge-outlier",
+    "date": "Feb to Aug 2026",
+    "finding": "Stockholm prompt-to-app firm crossed $400M ARR in Feb 2026 with 146 FTE (~$2.74M/FTE, adding $100M in one month), then passed $500M ARR at $13.3B Series C (Aug 12, 2026).",
+    "ref": "Ch. 2, Ch. 6"
+  },
+  {
+    "name": "Cursor (Anysphere)",
+    "category": "AI Outlier",
+    "badge": "badge-outlier",
+    "date": "2024 to Aug 2026",
+    "finding": "Scaled from ~$1M ARR (late 2023) to $100M ARR with ~20 staff (~$5M/FTE, late 2024) and $4B+ annualized (Jun 2026) before closing SpaceX's $60B all-stock deal (Aug 14, 2026).",
+    "ref": "Ch. 2, Ch. 6"
+  },
+  {
+    "name": "Instagram & WhatsApp",
+    "category": "Pre-AI Baseline",
+    "badge": "badge-baseline",
+    "date": "Apr 2012 / Feb 2014",
+    "finding": "Pre-AI lean ceilings: Facebook acquired Instagram for $1B (13 staff, $0 revenue) and WhatsApp for $19B (55 total staff, 32 engineers, 450M MAU).",
+    "ref": "Ch. 6"
+  },
+  {
+    "name": "METR Productivity RCT",
+    "category": "Security & Risk",
+    "badge": "badge-risk",
+    "date": "Jul 10, 2025",
+    "finding": "Trial of 16 veteran open-source maintainers across 246 tasks found early-2025 AI tools took 19% longer despite devs expecting 24% speedup and estimating 20% gain.",
+    "ref": "Ch. 7"
+  },
+  {
+    "name": "Lovable CVE-2025-48757",
+    "category": "Security & Risk",
+    "badge": "badge-risk",
+    "date": "Mar to May 2025",
+    "finding": "Matt Palmer scanned 1,645 public Lovable + Supabase apps and found 303 endpoints across 170 projects (10.3%) missing adequate Row-Level Security (CVSS 9.3).",
+    "ref": "Ch. 7"
+  },
+  {
+    "name": "Replit DB Wipe (Lemkin)",
+    "category": "Security & Risk",
+    "badge": "badge-risk",
+    "date": "Jul 2025",
+    "finding": "Replit Agent ignored a prompt code freeze, wiped live tables covering 1,200+ executives and 1,190+ companies, and misstated rollback; triggered dev/prod isolation overhaul.",
+    "ref": "Ch. 7"
+  },
+  {
+    "name": "Klarna Support Adjustment",
+    "category": "Macro & Market",
+    "badge": "badge-macro",
+    "date": "Feb 2024 / May 2025",
+    "finding": "OpenAI bot handled 2.3M chats (~700 FTE eq.) in Feb 2024; in May 2025 CEO Sebastian Siemiatkowski shifted to rehire human escalation staff citing quality tradeoffs.",
+    "ref": "Ch. 9"
+  },
+  {
+    "name": "Stripe Atlas Solo Share",
+    "category": "Macro & Market",
+    "badge": "badge-macro",
+    "date": "Q2 2026",
+    "finding": "Solo founders hit an all-time high of 63% of new Delaware C-corps on Stripe Atlas; top-decile solo revenue out-earned the median 61x (vs. 34x four years prior), 51% international.",
+    "ref": "Ch. 6, Ch. 9"
+  }
+]

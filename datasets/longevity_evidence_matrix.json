@@ -1,0 +1,135 @@
+[
+  {
+    "id": "urolithin-a",
+    "name": "Urolithin A",
+    "pathway": "Mitochondria / Mitophagy",
+    "tier": "Human RCT",
+    "status": "Supplement",
+    "biomarker": "Mitophagy gene expression & muscle endurance in older adults",
+    "notes": "Gut-derived postbiotic activating PINK1/Parkin mitophagy; randomized human trials measured muscle strength & mitochondrial biomarkers.",
+    "link": "https://greyarealabs.co/2025/08/15/mitochondrial-health-urolithin-a-vs-pqq-benefits-explored/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "nmn",
+    "name": "NMN (Nicotinamide Mononucleotide)",
+    "pathway": "NAD+ Metabolism",
+    "tier": "Human RCT",
+    "status": "Supplement",
+    "biomarker": "Whole-blood NAD+ elevation in 60 to 90 day trials",
+    "notes": "Direct NAD+ precursor studied across healthy middle-aged and older adults for blood NAD+ levels, walking speed, and insulin sensitivity.",
+    "link": "https://greyarealabs.co/2025/09/23/the-best-longevity-supplements-nad-nmn-and-glynac-explained/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "nr",
+    "name": "NR (Nicotinamide Riboside)",
+    "pathway": "NAD+ Metabolism",
+    "tier": "Human RCT",
+    "status": "Supplement",
+    "biomarker": "Blood & PBMC NAD+ upregulation (300 to 1,000 mg/day)",
+    "notes": "Well-tolerated oral NAD+ precursor with multiple human pharmacokinetic and metabolic RCTs.",
+    "link": "https://greyarealabs.co/2026/02/25/nmn-vs-nr-which-nad-precursor-is-actually-better-2026-evidence-review/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "glynac",
+    "name": "GlyNAC (Glycine + NAC)",
+    "pathway": "Antioxidant / Glutathione",
+    "tier": "Human RCT",
+    "status": "Supplement",
+    "biomarker": "Glutathione restoration, oxidative stress & mitochondrial oxidation",
+    "notes": "Baylor College of Medicine open-label and randomized trials in older adults examined glutathione deficit correction and inflammation markers.",
+    "link": "https://greyarealabs.co/2025/09/23/the-best-longevity-supplements-nad-nmn-and-glynac-explained/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "coq10",
+    "name": "CoQ10 / Ubiquinol",
+    "pathway": "Mitochondria / Mitophagy",
+    "tier": "Human RCT",
+    "status": "Supplement",
+    "biomarker": "Electron transport chain cofactor & fatigue biomarkers",
+    "notes": "Supports mitochondrial ATP synthesis; Ubiquinol offers higher plasma bioavailability than oxidized ubiquinone.",
+    "link": "https://greyarealabs.co/2026/02/25/urolithin-a-vs-coq10-which-mitochondrial-supplement-is-worth-taking-2026/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "pqq",
+    "name": "PQQ (Pyrroloquinoline Quinone)",
+    "pathway": "Mitochondria / Mitophagy",
+    "tier": "Pilot Human",
+    "status": "Supplement",
+    "biomarker": "PGC-1alpha mitochondrial biogenesis signaling & urinary metabolites",
+    "notes": "Investigated primarily in small human pilot trials and preclinical models for mitochondrial biogenesis.",
+    "link": "https://greyarealabs.co/2025/08/15/mitochondrial-health-urolithin-a-vs-pqq-benefits-explored/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "rapamycin",
+    "name": "Rapamycin (Sirolimus)",
+    "pathway": "mTOR / Autophagy",
+    "tier": "Human RCT",
+    "status": "Prescription (Off-label)",
+    "biomarker": "mTORC1 inhibition, vaccine response & aging trials (PEARL)",
+    "notes": "Strongest lifespan extension reproducibility in ITP mice; studied in intermittent low-dose human trials under physician supervision.",
+    "link": "https://greyarealabs.co/2026/02/20/rapamycin-longevity-complete-guide/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "fisetin",
+    "name": "Fisetin",
+    "pathway": "Senolytics",
+    "tier": "Pilot Human",
+    "status": "Supplement",
+    "biomarker": "Senescent-cell markers & inflammatory cytokines under study",
+    "notes": "Dietary flavonoid senolytic evaluated in Mayo Clinic pilot protocols; strong mouse senomorphic signal, definitive large human RCTs pending.",
+    "link": "https://greyarealabs.co/2025/08/15/fisetin-quercetin-and-dasatinib-the-future-of-longevity/",
+    "book": "FORK"
+  },
+  {
+    "id": "d-plus-q",
+    "name": "Dasatinib + Quercetin (D+Q)",
+    "pathway": "Senolytics",
+    "tier": "Pilot Human",
+    "status": "Prescription / Research",
+    "biomarker": "p16INK4a+ & senescence-associated beta-gal reduction in pilot biopsies",
+    "notes": "First human senolytic combination tested in diabetic kidney disease and idiopathic pulmonary fibrosis pilot cohorts under clinical oversight.",
+    "link": "https://greyarealabs.co/2025/08/15/fisetin-quercetin-and-dasatinib-the-future-of-longevity/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "taurine",
+    "name": "Taurine",
+    "pathway": "Cytoprotection / Osmolyte",
+    "tier": "Animal / Preclinical",
+    "tierDetail": "Preclinical longevity + human observational",
+    "status": "Supplement",
+    "biomarker": "Mouse median lifespan extension (10 to 12 percent in 2023 Science study)",
+    "notes": "Abundant sulfur amino acid showing lifespan extension in mice; observational links in humans, randomized human aging trials ongoing.",
+    "link": "https://greyarealabs.co/2026/01/08/taurine-and-longevity-what-the-latest-research-reveals/",
+    "book": "LONGEVITY"
+  },
+  {
+    "id": "ca-akg",
+    "name": "Ca-AKG (Calcium Alpha-Ketoglutarate)",
+    "pathway": "Metabolic / Epigenetics",
+    "tier": "Animal / Preclinical",
+    "status": "Supplement",
+    "biomarker": "Mouse healthspan & retrospective epigenetic clock cohort",
+    "notes": "Krebs-cycle intermediate examined in preclinical lifespan studies and retrospective methylation cohorts; prospective RCTs emerging.",
+    "link": "https://greyarealabs.co/2025/09/23/the-best-longevity-supplements-nad-nmn-and-glynac-explained/",
+    "book": "FORK"
+  },
+  {
+    "id": "apigenin",
+    "name": "Apigenin (CD38 Inhibitor)",
+    "pathway": "NAD+ Metabolism",
+    "tier": "Animal / Preclinical",
+    "status": "Supplement",
+    "biomarker": "CD38 ectoenzyme inhibition preserving cellular NAD+",
+    "notes": "Chamomile flavonoid studied preclinically to reduce CD38-driven NAD+ degradation alongside NR/NMN.",
+    "link": "https://greyarealabs.co/2025/09/23/the-best-longevity-supplements-nad-nmn-and-glynac-explained/",
+    "book": "LONGEVITY"
+  }
+]
