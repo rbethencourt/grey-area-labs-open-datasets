@@ -1,8 +1,13 @@
 # Grey Area Labs Open Datasets (CC BY-SA 4.0)
 
-Structured, reproducible JSON and CSV research datasets curated by **Ryan Bethencourt** at **[Grey Area Labs](https://greyarealabs.co/)** powering five free interactive browser tools and two open-license nonfiction book series (*The Decentralized Revolution Series* and *The Frontier Series*).
+Structured, reproducible JSON and CSV research datasets curated by **Ryan Bethencourt** at **[Grey Area Labs](https://greyarealabs.co/)** powering six free interactive browser tools and three open-license nonfiction book series (*The Decentralized Revolution Series*, *The Frontier Series*, and *The Titans Series*).
 
 ## Included Datasets
+
+### [Titans Financial & Compute Explorer (2026)](https://greyarealabs.co/tools/titans-financial-compute-explorer/) (`16` rows)
+- Files: [`datasets/titans_ai_space_benchmarks_2026.json`](datasets/titans_ai_space_benchmarks_2026.json) | [`datasets/titans_ai_space_benchmarks_2026.csv`](datasets/titans_ai_space_benchmarks_2026.csv)
+- Companion series: [The Titans Series](https://greyarealabs.co/titans-series/) ([OPENAI](https://greyarealabs.co/go/openai-pb) | [SPACEX](https://greyarealabs.co/go/spacex-pb) | [ANTHROPIC](https://greyarealabs.co/go/anthropic-pb) | [GOOGLE DEEPMIND](https://greyarealabs.co/go/deepmind-pb))
+- Summary: Verified 2026 comparison matrix spanning OpenAI, SpaceX-xAI, Anthropic, and Google DeepMind across IPO/valuation marks, revenue lines, silicon stacks, compute commitments, and flagship milestones.
 
 ### [Longevity Supplement Evidence Matrix](https://greyarealabs.co/tools/longevity-evidence-matrix/) (`12` rows)
 - Files: [`datasets/longevity_evidence_matrix.json`](datasets/longevity_evidence_matrix.json) | [`datasets/longevity_evidence_matrix.csv`](datasets/longevity_evidence_matrix.csv)
